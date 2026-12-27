@@ -50,8 +50,6 @@ The script outputs `docs/index.html` (using `shell.html` if present), opens `htt
 
 * If `img/` or loose image files (`png`, `jpg`, `jpeg`, `bmp`, `gif`, `webp`) are present, `build_web.sh` preloads them into `/img` in the virtual filesystem.
 
-Would you like to include a **Usage / Controls** section (typing, Backspace, Enter, and `quit` behavior) in the `README.md` as well?
-
 ## Credits and license
 
 C++/SDL3 port of [eliza.py](https://github.com/jezhiggins/eliza.py)
