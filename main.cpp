@@ -1,3 +1,9 @@
+// C++/SDL3 port of eliza.py
+// Original by Joe Strout, with updates by Jeff Epler
+// and Jez Higgins: https://github.com/jezhiggins/eliza.py
+// Copyright (c) 2002-2017 JezUK Ltd, Joe Strout, Jeff Epler
+// MIT License - see LICENSE
+
 #include <SDL3/SDL.h>
 
 #ifdef __EMSCRIPTEN__
